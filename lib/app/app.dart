@@ -1,4 +1,6 @@
 import 'package:flutter/material.dart';
+
+import 'router.dart';
 import 'theme.dart';
 
 class JammyApp extends StatelessWidget {
@@ -6,21 +8,11 @@ class JammyApp extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return MaterialApp(
+    return MaterialApp.router(
       debugShowCheckedModeBanner: false,
       title: 'Jammy',
       theme: AppTheme.lightTheme,
-      home: const Scaffold(
-        body: Center(
-          child: Text(
-            'Welcome to Jammy 🍔',
-            style: TextStyle(
-              fontSize: 28,
-              fontWeight: FontWeight.bold,
-            ),
-          ),
-        ),
-      ),
+      routerConfig: appRouter,
     );
   }
 }
